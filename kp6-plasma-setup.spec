@@ -8,7 +8,7 @@
 Summary:	Plasma Setup
 Name:		kp6-%{kpname}
 Version:	6.8.4
-Release:	2
+Release:	3
 License:	LGPL v2.1+
 Group:		X11/Applications
 Source0:	https://download.kde.org/stable/plasma/%{kdeplasmaver}/%{kpname}-%{version}.tar.xz
